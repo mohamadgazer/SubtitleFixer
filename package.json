@@ -1,0 +1,7 @@
+{
+  "name": "subtitlefixer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline subtitle punctuation repair tool"
+}
