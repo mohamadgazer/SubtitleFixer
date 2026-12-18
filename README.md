@@ -2,11 +2,15 @@
 
 **A lightweight, offline tool for repairing misplaced punctuation in subtitle files.**
 
-[**Try Online**](https://mohamadgazer.github.io/SubtitleFixer/) · [Download Latest Release](https://github.com/mohamadgazer/SubtitleFixer/releases/latest)
-
 SubtitleFixer scans subtitle text lines for punctuation marks placed at the beginning of a line and can move those marks to the end of that line. It runs entirely in your browser: no account, server, upload, or AI required.
 
 > Version 1.0.0 · MIT License
+
+## [Try SubtitleFixer Online](https://mohamadgazer.github.io/SubtitleFixer/)
+
+**GitHub Pages:** [https://mohamadgazer.github.io/SubtitleFixer/](https://mohamadgazer.github.io/SubtitleFixer/)
+
+**Download ZIP:** [Download the main-branch ZIP archive](https://github.com/mohamadgazer/SubtitleFixer/archive/refs/heads/main.zip)
 
 ## Features
 
@@ -19,9 +23,9 @@ SubtitleFixer scans subtitle text lines for punctuation marks placed at the begi
 - Exports UTF-8 **without a BOM** for compatibility with subtitle players and browser extensions.
 - Original files are never overwritten.
 
-## Quick start
+## Quick Start
 
-1. Download or clone this repository.
+1. Download the [ZIP archive](https://github.com/mohamadgazer/SubtitleFixer/archive/refs/heads/main.zip) or clone this repository.
 2. Open `index.html` in a modern browser.
 3. Drop an `.srt` file into the page.
 4. Select the language profile that matches the subtitle.
@@ -30,13 +34,15 @@ SubtitleFixer scans subtitle text lines for punctuation marks placed at the begi
 
 No build step or dependencies are required.
 
-### Online or offline
+## Online vs Offline Usage
 
-Use **Try Online** to open the app on GitHub Pages; an internet connection is needed to load the page. Your subtitle file is still processed only in your browser and is never uploaded. For offline use, download or clone the project and run it locally as described below; after the app files are available on your device, subtitle processing does not need an internet connection.
+Use **Try SubtitleFixer Online** to open the app on GitHub Pages; an internet connection is needed to load the page. Your subtitle file is still processed only in your browser and is never uploaded.
+
+For offline use, download the ZIP archive or clone the project and run it locally. After the app files are available on your device, subtitle processing does not need an internet connection.
 
 ### Run from a local server (optional)
 
-Some browsers restrict JavaScript modules when an HTML file is opened directly. If that happens, run a tiny local server from the project directory:
+Some browsers restrict JavaScript modules when an HTML file is opened directly. If that happens, run a small local server from the project directory:
 
 ```bash
 python -m http.server 8000
@@ -44,7 +50,7 @@ python -m http.server 8000
 
 Then open <http://localhost:8000/>.
 
-## Supported punctuation profiles
+## Supported Punctuation Profiles
 
 | Profile | Punctuation considered at line start |
 | --- | --- |
@@ -58,7 +64,11 @@ Then open <http://localhost:8000/>.
 
 The colon (`:`) can also be enabled separately. It is disabled by default because colons may be used in speaker labels or dialogue formatting.
 
-## Important limitations
+## Privacy
+
+Your subtitle file is read and processed in your browser. SubtitleFixer contains no analytics, tracking, remote API calls, or upload mechanism.
+
+## Important Limitations
 
 SubtitleFixer uses deterministic text rules, not artificial intelligence. It does not understand the meaning of a sentence. A punctuation mark at the start of a line may occasionally be intentional, so **review the preview before using the output**.
 
@@ -66,11 +76,7 @@ The tool currently focuses on misplaced punctuation at the beginning of subtitle
 
 The parser performs a basic timing-line check; it is not a full formal validator for every subtitle dialect. SRT is the supported format in this release.
 
-## Privacy
-
-Your subtitle file is read and processed in your browser. SubtitleFixer contains no analytics, tracking, remote API calls, or upload mechanism.
-
-## Project structure
+## Project Structure
 
 ```text
 SubtitleFixer/
